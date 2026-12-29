@@ -3,6 +3,7 @@ package lt.vu.usecases;
 import lt.vu.interceptors.LoggedInvocation;
 import lt.vu.services.CarPriceGenerator;
 
+import javax.enterprise.context.RequestScoped;
 import javax.enterprise.context.SessionScoped;
 import javax.faces.context.FacesContext;
 import javax.inject.Inject;
